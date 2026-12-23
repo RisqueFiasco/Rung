@@ -1,4 +1,5 @@
-# Unified Network Gateway (Raspberry Pi)
+# Unified Network Manager (Raspberry Pi)
+By Risque Fiasco, co-authored with Claude (Anthropic)
 
 A modular daemon that manages multiple radio links — WiFi, LoRa/Meshtastic
 mesh, and (future) CB-with-modem — from one place, auto-connecting to
