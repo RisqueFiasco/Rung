@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36736811/README.md)
 # Unified Network Gateway (Raspberry Pi)
 
 A modular daemon that manages multiple radio links — WiFi, LoRa/Meshtastic
